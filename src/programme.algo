@@ -14,3 +14,13 @@ DEBUT_ALGORITHME
         essais PREND_LA_VALEUR essais + 1
         SI (proposition < nombre_secret) ALORS
             AFFICHER "C'est plus !"
+SINON
+            SI (proposition > nombre_secret) ALORS
+                AFFICHER "C'est moins !"
+            FIN_SI
+        FIN_SI
+        FIN_TANT_QUE
+    AFFICHER "Bravo ! Vous avez trouve en :"
+    AFFICHER essais
+    AFFICHER "essai(s)."
+FIN_ALGORITHME
