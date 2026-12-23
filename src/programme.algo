@@ -8,3 +8,9 @@ DEBUT_ALGORITHME
     nombre_secret PREND_LA_VALEUR ALGOBOX_ALEA_ENT(1, 100)
     proposition PREND_LA_VALEUR 0
     essais PREND_LA_VALEUR 0
+ TANT_QUE (proposition != nombre_secret) FAIRE
+        DEBUT_TANT_QUE
+        LIRE proposition
+        essais PREND_LA_VALEUR essais + 1
+        SI (proposition < nombre_secret) ALORS
+            AFFICHER "C'est plus !"
