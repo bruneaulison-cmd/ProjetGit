@@ -2,3 +2,9 @@ VARIABLES
     nombre_secret EST_DU_TYPE NOMBRE
     proposition EST_DU_TYPE NOMBRE
     essais EST_DU_TYPE NOMBRE
+DEBUT_ALGORITHME
+    AFFICHER "=== Bienvenue dans le jeu du Nombre Mystere ==="
+    AFFICHER "Devinez un nombre entier compris entre 1 et 100."
+    nombre_secret PREND_LA_VALEUR ALGOBOX_ALEA_ENT(1, 100)
+    proposition PREND_LA_VALEUR 0
+    essais PREND_LA_VALEUR 0
